@@ -10,3 +10,18 @@
 ## ROS/Decentraland
 * Completed Publisher Subscriber demos and got a firmer understanding of how to begin implementing ROS elements
 
+# Week 3 (3/28-4/3)
+## PCB
+## Firmware
+## ROS/Decentraland
+
+# Week 2 (4/4-4/10)
+## PCB
+* PCB Schematic and Board Layout for Version 1 Complete.
+## Firmware
+## ROS/Decentraland
+
+# Week 2 (4/11-4/17)
+## PCB
+## Firmware
+## ROS/Decentraland
